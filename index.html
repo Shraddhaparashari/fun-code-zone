@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>fun-code-zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+   👶 Kids HTML • CSS • JavaScript Playground
+</header>
+
+<div class="container">
+
+  <div class="editor">
+    <h3>HTML</h3>
+    <textarea id="html">
+<h1>Hello Kids 👋This Is Shraddha!</h1>
+<p>Start your CODING journey here:)</p>
+    </textarea>
+
+    <h3>CSS</h3>
+    <textarea id="css">
+h1 { color: #ffcad4; }
+p { font-size: 20px; }
+    </textarea>
+
+    <h3>JavaScript</h3>
+    <textarea id="js">
+alert("Welcome Shradians!");
+    </textarea>
+
+    <div class="buttons">
+      <button class="run" onclick="runCode()">▶ Run Code</button>
+      <button class="clear" onclick="clearCode()">❌ Clear</button>
+    </div>
+  </div>
+
+  <div class="output">
+    <div class="msg-output">OUTPUT</div>
+    <iframe id="result"></iframe>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
